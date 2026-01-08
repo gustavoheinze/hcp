@@ -1,0 +1,61 @@
+{
+  "emotions": {
+    "feliz": 9907,
+    "triste": 35545,
+    "enfadado": 35539,
+    "miedo": 10261
+  },
+  "people": {
+    "mamá": 2458,
+    "papá": 31146,
+    "hermano": 2423,
+    "hermana": 2422,
+    "yo": 6632
+  },
+  "activities": {
+    "cansado": 35537,
+    "bien": 5397,
+    "mal": 5504,
+    "jugar": 23392,
+    "salir": 6606,
+    "música": 24791,
+    "televisión": 25498,
+    "escuela": 32446,
+    "parque": 2859,
+    "terminado": 28429
+  },
+  "animals": {
+    "perro": {
+      "id": 7202,
+      "sound": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Neighborhood_dog_barking.ogg"
+    },
+    "gato": {
+      "id": 7114,
+      "sound": "https://upload.wikimedia.org/wikipedia/commons/6/64/Domestic_Cat_Meow_Short.ogg"
+    },
+    "vaca": {
+      "id": 2609,
+      "sound": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Cow_moo.ogg"
+    },
+    "oveja": {
+      "id": 2489,
+      "sound": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Baa.ogg"
+    },
+    "león": {
+      "id": 25187,
+      "sound": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Lions_Roaring_and_Grumbling.ogg"
+    },
+    "gallina": {
+      "id": 2403,
+      "sound": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Chicken_Hen_Clucking.ogg"
+    },
+    "pato": {
+      "id": 28479,
+      "sound": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Mallard_Ducks_Quacking.ogg"
+    },
+    "elefante": {
+      "id": 2372,
+      "sound": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Elephant_Trumpeting.ogg"
+    }
+  }
+}

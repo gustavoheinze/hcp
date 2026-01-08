@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HCP - Tablero de Comunicación</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <div id="app">
+        <header>
+            <h1>Tablero de Comunicación</h1>
+            <p>Selecciona pictogramas para comunicarte</p>
+        </header>
+
+        <section id="phrase-display" aria-label="Frase construida">
+            <!-- Selected items will appear here -->
+        </section>
+
+        <main id="board">
+            <section class="category-section" id="emotions-section">
+                <h2 class="category-title" style="color: var(--emotion-color)">Emociones</h2>
+                <div class="grid" id="emotions-grid"></div>
+            </section>
+
+            <section class="category-section" id="people-section">
+                <h2 class="category-title" style="color: var(--people-color)">Personas</h2>
+                <div class="grid" id="people-grid"></div>
+            </section>
+
+            <section class="category-section" id="activities-section">
+                <h2 class="category-title" style="color: var(--activity-color)">Actividades</h2>
+                <div class="grid" id="activities-grid"></div>
+            </section>
+
+            <section class="category-section" id="animals-section">
+                <h2 class="category-title" style="color: #f59e0b">Animales</h2>
+                <div class="grid" id="animals-grid"></div>
+            </section>
+        </main>
+
+        <footer style="margin-top: 4rem; text-align: center; color: #94a3b8; font-size: 0.875rem;">
+            Powered by ARASAAC Pictograms
+        </footer>
+    </div>
+    <script src="index.js" defer></script>
+</body>
+
+</html>
